@@ -9,7 +9,7 @@
 
     <meta name="description" content="Portfolio of Abdul Malik Khan, software engineering student, developer and startup founder.">
 
-    <meta name="theme-color" content="#F3EBDD">
+    <meta name="theme-color" content="#050505">
 
     <link rel="stylesheet" href="style.css">
 
@@ -65,6 +65,11 @@
 
                     <a href="#about" class="btn btn-outline">
                         More About Me
+                    </a>
+
+                    <a href="resume.pdf" class="btn btn-outline"
+                       target="_blank" rel="noopener noreferrer">
+                        ↓ View My Resume
                     </a>
 
                 </div>
@@ -276,53 +281,53 @@
         </section>
 
 
-        
-<!-- EXPERTISE SECTION -->
-<section class="skills section" id="skills">
+        <!-- EXPERTISE SECTION -->
+        <section class="skills section" id="skills">
 
-    <div class="section-label">
-        <span>03</span>
-        <span>MY CREATIVE TOOLKIT</span>
-    </div>
+            <div class="section-label">
+                <span>03</span>
+                <span>MY CREATIVE TOOLKIT</span>
+            </div>
 
-    <div class="section-title">
-        <h2>My creative <span>toolkit.</span></h2>
-        <p>Technologies I explore, tools I use and ideas I love building.</p>
-    </div>
+            <div class="section-title">
+                <h2>My creative <span>toolkit.</span></h2>
+                <p>Technologies I explore, tools I use and ideas I love building.</p>
+            </div>
 
-    <div class="skills-list">
+            <div class="skills-list">
 
-        <div class="skill">
-            <span>01 / CODE</span>
-            <h3>Development</h3>
-            <p>Python · JavaScript · HTML · CSS</p>
-        </div>
+                <div class="skill">
+                    <span>01 / CODE</span>
+                    <h3>Development</h3>
+                    <p>Python · JavaScript · HTML · CSS</p>
+                </div>
 
-        <div class="skill">
-            <span>02 / CREATE</span>
-            <h3>App Building</h3>
-            <p>React Native · Expo</p>
-        </div>
+                <div class="skill">
+                    <span>02 / CREATE</span>
+                    <h3>App Building</h3>
+                    <p>React Native · Expo</p>
+                </div>
 
-        <div class="skill">
-            <span>03 / BUILD</span>
-            <h3>My Tools</h3>
-            <p>Git · GitHub · VS Code · Xcode</p>
-        </div>
+                <div class="skill">
+                    <span>03 / BUILD</span>
+                    <h3>My Tools</h3>
+                    <p>Git · GitHub · VS Code · Xcode</p>
+                </div>
 
-        <div class="skill">
-            <span>04 / THINK</span>
-            <h3>Entrepreneurial Mindset</h3>
-            <p>Artificial Intelligence · Startups · Product Thinking</p>
-        </div>
+                <div class="skill">
+                    <span>04 / THINK</span>
+                    <h3>Entrepreneurial Mindset</h3>
+                    <p>Artificial Intelligence · Startups · Product Thinking</p>
+                </div>
 
-    </div>
+            </div>
 
-    <p class="skills-footer">
-        THINK. CREATE. EXPERIMENT. BUILD.
-    </p>
+            <p class="skills-footer">
+                THINK. CREATE. EXPERIMENT. BUILD.
+            </p>
 
-</section>
+        </section>
+
 
         <!-- CONTACT SECTION -->
         <section class="contact section" id="contact">
@@ -385,7 +390,7 @@
     <!-- FOOTER -->
     <footer>
 
-        <a href="#home" class="logo">AMK.</a>
+        <a href="#home" class="logo">Abdul Malik Khan<span>.</span></a>
 
         <p>
             © <span id="year"></span>
@@ -419,6 +424,29 @@
         <a href="#home">BACK TO TOP ↑</a>
 
     </footer>
+
+
+    <!-- LO-FI MUSIC PLAYER -->
+    <div class="music-player" role="group" aria-label="Background music controls">
+
+        <audio id="lofi-audio" loop preload="auto">
+            <source src="audio/lofi.mp3" type="audio/mpeg">
+        </audio>
+
+        <button id="music-toggle" type="button" aria-label="Play music">
+            <span id="music-icon" aria-hidden="true">▶</span>
+        </button>
+
+        <div class="music-info">
+            <span>LO-FI AMBIENCE</span>
+            <small id="music-status" aria-live="polite">Preparing music...</small>
+        </div>
+
+        <button id="music-mute" type="button" aria-label="Mute music">
+            ♪
+        </button>
+
+    </div>
 
 
     <!-- JAVASCRIPT -->
